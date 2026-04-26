@@ -1,0 +1,32 @@
+Algorithm Sentence_Analysis
+Variables:
+    ch : character
+    length, words, vowels : integer
+    i : integer
+
+Begin
+    length := 0
+    words := 1
+    vowels := 0
+
+    Read ch
+
+    WHILE ch <> '.' DO
+        length := length + 1
+
+        IF ch = ' ' THEN
+            words := words + 1
+        ENDIF
+
+        IF ch = 'a' OR ch = 'e' OR ch = 'i' OR ch = 'o' OR ch = 'u' 
+           OR ch = 'A' OR ch = 'E' OR ch = 'I' OR ch = 'O' OR ch = 'U' THEN
+            vowels := vowels + 1
+        ENDIF
+
+        Read ch
+    ENDWHILE
+
+    Write(length)
+    Write(words)
+    Write(vowels)
+End
